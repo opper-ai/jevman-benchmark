@@ -1,0 +1,9 @@
+{
+  "name": "Elephant-1 9B Q8_0 (llama.cpp, RTX 5080)",
+  "by": "theogravity",
+  "url": "https://huggingface.co/baselabs/elephant-1",
+  "kind": "decision",
+  "benchVersion": 1,
+  "recordedAt": "2026-12-29T05:38:08.075Z",
+  "games": 100
+}
